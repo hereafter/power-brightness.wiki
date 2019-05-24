@@ -18,5 +18,11 @@ When everything works, Here is how it works.
 
 ![](https://github.com/hereafter/power-brightness/blob/master/images/dmeo.gif)
 
+With 1.3 update it addresses the elephant in the room, the notification icon was ugly in light themed May 2019 windows update.
+
+Now here is how theme works
+
+![](https://github.com/hereafter/power-brightness/blob/master/images/themes.gif)
+
 
 
