@@ -14,28 +14,27 @@ It lists all displays connected with software brightness adjsutment in one place
 **[WARNING] NOT all monitors support brightness adjustment via software**
 
 
-When everything works, Here is how it works.
+When everything is fine, here is how it works.
 
 ![](https://github.com/hereafter/power-brightness/blob/master/images/dmeo.gif)
 
-With 1.3 update it addresses the elephant in the room, the notification icon was ugly in light themed May 2019 windows update.
+Update 1.3 addresses the elephant in the room, the notification icon was ugly in light themed May 2019 windows version.
 
-Now here is how theme works
-
+From now on, this is how it looks under different theme settings
 ![](https://github.com/hereafter/power-brightness/blob/master/images/themes.gif)
 
 
 Right click on the notification icon brings up the menu
-
-From where you may turn off all displays
+From where you may choose to turn off all displays
 
 ![](https://github.com/hereafter/power-brightness/blob/master/images/turnoff.gif)
 
 
-If anything all of sudden doesn't work, here is a quick restart for you
+If anything all of sudden not working for you, here is a quick restart option for you.
+
 
 ![](https://github.com/hereafter/power-brightness/blob/master/images/restart.gif)
 
-Please use [Issues](https://github.com/hereafter/power-brightness/issues) page to report issues, i will try my best to solve them.
+Please use [Issues](https://github.com/hereafter/power-brightness/issues) page to report issues, i will try my best to resolve them.
 
 
