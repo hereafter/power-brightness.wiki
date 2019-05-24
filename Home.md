@@ -14,6 +14,9 @@ It lists all displays connected with software brightness adjsutment in one place
 **[WARNING] NOT all monitors support brightness adjustment via software**
 
 
+When everything works, Here is how it works.
+
+![](https://github.com/hereafter/power-brightness/blob/master/images/dmeo.gif)
 
 
 
