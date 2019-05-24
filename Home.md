@@ -1,4 +1,10 @@
-Power Brightness
+# Power Brightness
+
+<a href='https://www.microsoft.com/store/apps/9p7w1zc5h5hw?cid=storebadge&ocid=badge'>
+<img src="https://store-images.s-microsoft.com/image/apps.14487.14104093308022606.55bb2fb3-669e-490a-a03c-43b3fc9718f6.5397b482-fdef-44e7-ac7d-b6bf8e6744bf?mode=scale&q=90&h=270&w=270&background=%23FF5900" width='104' height='104'>
+
+<img src="https://assets.windowsphone.com/85864462-9c82-451e-9355-a3d5f874397a/English_get-it-from-MS_InvariantCulture_Default.png" width="284" height="104">
+</a>
 
 Adjust brightness for your displays in taskbar notification area.
 Like your volume sliders.
