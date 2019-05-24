@@ -25,4 +25,17 @@ Now here is how theme works
 ![](https://github.com/hereafter/power-brightness/blob/master/images/themes.gif)
 
 
+Right click on the notification icon brings up the menu
+
+From where you may turn off all displays
+
+![](https://github.com/hereafter/power-brightness/blob/master/images/turnoff.gif)
+
+
+If anything all of sudden doesn't work, here is a quick restart for you
+
+![](https://github.com/hereafter/power-brightness/blob/master/images/restart.gif)
+
+Please use [Issues](https://github.com/hereafter/power-brightness/issues) page to report issues, i will try my best to solve them.
+
 
