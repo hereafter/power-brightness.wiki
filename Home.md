@@ -13,8 +13,7 @@ It lists all displays connected with software brightness adjsutment in one place
 
 **[WARNING] NOT all monitors support brightness adjustment via software**
 
-A critical bug is resolved in 1.3 update
-
+[A Critical bug is resolved in 1.3 update](https://github.com/hereafter/power-brightness/wiki/Quest-for-a-mysterious-bug)
 
 When everything is fine, here is how it works.
 
