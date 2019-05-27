@@ -4,7 +4,7 @@ You could see it in app reviews and it is reported here
 [Issue #1](https://github.com/hereafter/power-brightness/issues/1)
 
 This puzzles me a lot, because I've tested on all of my machines, and I am not able to reproduce this issue.
-And I have been suspect it is 3rd party application interference, or system issue. 
+And I have been suspecting it is 3rd party application interference, or system issue. 
 But it turns out to be my fault.
 
 I have been monitoring error reports collected by Windows Error Reporting.
