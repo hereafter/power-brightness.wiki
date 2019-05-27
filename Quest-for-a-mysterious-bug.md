@@ -1,4 +1,4 @@
-Many users are facing "Notification Icon" not in notification area.
+Many users are facing "Notification Icon" not visible in notification area after launch.
 You could see it in app reviews and it is reported here
 
 [https://github.com/hereafter/power-brightness/issues/1](Issue #1)https://github.com/hereafter/power-brightness/issues/1
